@@ -1,5 +1,3 @@
-# Database Schema
-
 `users`
 ---
 | Column name | Data type | Details |
@@ -65,4 +63,12 @@
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 ---
-
+`followings`
+---
+| Column name | Data type | Details |
+|-------------|:---------:|--------:|
+`organizer_id`|integer|not null, primary key
+`follower_id`|integer|not null, indexed
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+---
