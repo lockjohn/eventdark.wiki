@@ -7,7 +7,8 @@
 `email` | string | not null, indexed, unique
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique
-`organizer_description` | text | not null
+`profile_pic` | url | 
+`organizer_description` | text |
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 ---
