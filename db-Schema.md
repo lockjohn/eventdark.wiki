@@ -7,7 +7,7 @@
 `email` | string | not null, indexed, unique
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique
-`profile_pic` | url | 
+`profile_pic` | url |
 `organizer_description` | text |
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
@@ -24,7 +24,8 @@
 `location`|string|not null
 `description`|text|not null
 `price`|float|not null
-`event_type`| special |not null, included in set
+`available`|boolean| default: true, not null
+`event_type`|array |default: [], not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 ---
