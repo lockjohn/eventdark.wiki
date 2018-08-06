@@ -3,4 +3,4 @@ Welcome to the eventdark wiki!
 * [db Schema](https://github.com/lockjohn/eventdark/wiki/db-Schema)
 * [Sample State](https://github.com/lockjohn/eventdark/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/lockjohn/eventdark/wiki/frontend-routes-and-components)
-* Backend Routes
+* [Backend Routes](https://github.com/lockjohn/eventdark/wiki/backend-routes)
