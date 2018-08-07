@@ -6,7 +6,7 @@
 ## API Endpoints
 ---
 ### `users`
-* `GET /api/users/:id` - user show page json.jbuilder with registrations, followings
+* `GET /api/users/:id` - user show page json.jbuilder with registrations, followings, bookmarks
 * `POST /api/users` - sign up
 
 ### `session`
@@ -21,16 +21,16 @@
 * `DELETE /api/events/:id` - remove a event
 
 ### `registrations`
-* `POST /api/users/:user_id/registrations` - create registration to event
-* `DELETE /api/users/:user_id/registrations` - delete registration to event
+* `POST /api/users/:user_id/registrations` - create event registration 
+* `DELETE /api/users/:user_id/registrations` - delete event registration
 
--Note: registrations does not include a GET route because renders with the api/users/show.json.jbuilder view.
+-Note: registrations does not include a GET route, will render with the api/users/show.json.jbuilder view.
 
 ### `bookmarks`
 * `POST /api/users/:user_id/bookmarks` - bookmark an event
 * `DELETE /api/users/:user_id/bookmarks` - bookmark an event
 
--Note: bookmarks does not include a GET route because we will have these routes render the api/users/show.json.jbuilder view.
+-Note: bookmarks does not include a GET route, will render the api/users/show.json.jbuilder view.
 
 bonus:
 
