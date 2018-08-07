@@ -13,6 +13,9 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
+### `search`
+* `GET /api/search/?k=v` - index of search results
+
 ### `events`
 * `GET /api/events` - returns relevant events (filtered by data/params)
 * `GET /api/events/:id` - returns event
