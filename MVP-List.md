@@ -4,7 +4,9 @@ Eventdark, an Eventbrite clone, is a web app for creating event ticketing and re
 ### 1. New account creation, login, and guest/demo login - end of day 8.8.18
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in
+* Signup/Login and Navbar presentational components
+
 ### 2. A production README
 
 ### 3. Hosting on Heroku
@@ -12,8 +14,8 @@ Eventdark, an Eventbrite clone, is a web app for creating event ticketing and re
 ## Site-Specific Features:
 ### 4. Events - end of day 8.10.18
 * Users, as organizers, can create, update, and delete their events
-* Image catalog-based browsing and search, location-based indexing
-* Smooth, bug-free navigation, clean minimalist style
+* Event show page and index components
+* Smooth, bug-free navigation, clean minimalist style 
 * Adequate, appropriate, and engaging seeds to demonstrate the feature
 
 ### 5. Registration / Tickets - end of day 8.11.18
@@ -25,14 +27,13 @@ Eventdark, an Eventbrite clone, is a web app for creating event ticketing and re
 
 ### 6. Categories - end of day 8.13.18
 * Organizers can add or delete categories from their event descriptoin
-* Users can search events by category
 * Smooth, bug-free navigation; drop down menus and category based browsing
 * Adequate and appropriate seeds to demonstrate the feature
-
-### 7. Bookmark events - end of day 8.15.18
-* Users can bookmark events to keep track of them, or delete their bookmarks
 * Integrated icon styling to event components
+
+### 7. Search events - end of day 8.17.18
+* Users can search by event name, location and/or category
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### Bonus - Events GoogleMaps Integration - end of day 8.17.18
+### Bonus - Events GoogleMaps Integration
