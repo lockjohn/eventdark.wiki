@@ -4,7 +4,6 @@
 |-------------|:---------:|--------:|
 `id`|integer    | not null, primary key |
 `username` | string |not null, indexed
-`email` | string | not null, indexed, unique
 `password_digest` | string | not null
 `session_token` | string | not null, indexed, unique
 `organizer`|boolean| default: false, not null
@@ -21,11 +20,11 @@ associations:
 | Column name | Data type | Details |
 |-------------|:---------:|--------:|
 `id`|integer    | not null, primary key
-`event_name`|string|not null, indexed
-`organizer_id`|integer|not null, indexed, unique to event_name
+`name`|string|not null, indexed
+`organizer_id`|integer|not null, indexed, unique to name
 `date`|datetime|not null
 `time`|datetime|not null
-`location`|string|not null
+`location_id`|string|not null
 `description`|text|not null
 `price`|float|not null
 `capacity`|integer|not null
