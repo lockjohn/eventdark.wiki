@@ -3,7 +3,7 @@ Eventdark, an Eventbrite clone, is a web app for creating event ticketing and re
 
 ### 1. New account creation, login, and guest/demo login - end of day 8.9.18
 * Users can sign up, sign in, log out
-* Users can use a demo login to try the site
+* Users can use a demo login to try the site - deferred to end of project
 * Users can't use certain features without logging in
 * Signup/Login and Navbar presentational components
 
