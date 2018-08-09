@@ -1,7 +1,7 @@
 # MVP List
 Eventdark, an Eventbrite clone, is a web app for creating event ticketing and registration pages and reaching targeted audiences. Event producers can list upcoming events, which can then be searched--by category, location, date, or event producer--by app users with goal of users purchasing tickets through the site or bookmarking events for future purchase.
 
-### 1. New account creation, login, and guest/demo login - end of day 8.8.18
+### 1. New account creation, login, and guest/demo login - end of day 8.9.18
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
@@ -9,16 +9,16 @@ Eventdark, an Eventbrite clone, is a web app for creating event ticketing and re
 
 ### 2. A production README
 
-### 3. Hosting on Heroku
+### 3. Hosting on Heroku 8.9.18
 
 ## Site-Specific Features:
-### 4. Events - end of day 8.10.18
+### 4. Events - end of day 8.11.18
 * Users, as organizers, can create, update, and delete their events
 * Event show page and index components
 * Smooth, bug-free navigation, clean minimalist style 
 * Adequate, appropriate, and engaging seeds to demonstrate the feature
 
-### 5. Registration / Tickets - end of day 8.11.18
+### 5. Registration / Tickets - end of day 8.12.18
 * Users can register for events, and delete events
 * Organizers can see who is registered for events
 * Adequate styling, cross integration with events/users profile
