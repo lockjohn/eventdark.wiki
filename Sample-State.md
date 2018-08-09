@@ -12,7 +12,6 @@
         description: "Fancy dinner with a fancy hand fan!",
         price: 159.99,
         capacity: 25,
-        event_type: "Outdoors",
         category: "Arts",
       },
       2: {
