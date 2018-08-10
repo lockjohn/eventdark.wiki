@@ -13,13 +13,14 @@ Eventdark, an Eventbrite clone, is a web app for creating event ticketing and re
 
 ## Site-Specific Features:
 ### 4. Events - end of day 8.11.18
-* Users, as organizers, can create, update, and delete their events
+* Users, as organizers, can create, update
 * Event show page and index components
+* Event images hosted thru Active Storage on AWS
 * Smooth, bug-free navigation, clean minimalist style 
 * Adequate, appropriate, and engaging seeds to demonstrate the feature
 
 ### 5. Registration / Tickets - end of day 8.12.18
-* Users can register for events, and delete events
+* Users can register for events
 * Organizers can see who is registered for events
 * Adequate styling, cross integration with events/users profile
 * Smooth, bug-free navigation
