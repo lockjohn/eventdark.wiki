@@ -5,7 +5,8 @@
       1: {
         id: 1,
         event_name: "Summer Fan-ceee Fest",
-        organizer_id: 111,
+        organizer: "fancy_diner",
+        organizer_description: "I throw fancy dinner parties, only fancy people allowed!",
         date: 8/7/2018,
         time: 20:00,
         location_id: 1
@@ -71,16 +72,12 @@
     Users: {
       111: {
         id: 111,
-        username: "fancy_diner",
-        email: "gourmet@gmail.com",
-        organizer_description: "I throw fancy dinner parties, only fancy people allowed!", 
+        username: "fancy_diner", 
         organizer: true,
       },
       275: {
         id: 275,
         username: "blue_moon",
-        email: "bluemoon@moon.com",
-        organizer_description: "",
         organizer: false,
       }
     }
