@@ -12,21 +12,21 @@ Eventdark, an Eventbrite clone, is a web app for creating event ticketing and re
 ### 3. Hosting on Heroku 8.9.18
 
 ## Site-Specific Features:
-### 4. Events - end of day 8.11.18
+### 4. Events - end of day 8.12.18
 * Users, as organizers, can create, update
 * Event show page and index components
 * Event images hosted thru Active Storage on AWS
 * Smooth, bug-free navigation, clean minimalist style 
 * Adequate, appropriate, and engaging seeds to demonstrate the feature
 
-### 5. Registration / Tickets - end of day 8.12.18
+### 5. Registration / Tickets - end of day 8.13.18
 * Users can register for events
 * Organizers can see who is registered for events
 * Adequate styling, cross integration with events/users profile
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 6. Categories - end of day 8.13.18
+### 6. Categories - end of day 8.14.18
 * Organizers can add or delete categories from their event descriptoin
 * Smooth, bug-free navigation; drop down menus and category based browsing
 * Adequate and appropriate seeds to demonstrate the feature
