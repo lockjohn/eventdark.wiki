@@ -64,7 +64,7 @@ associations:
 * `belongs_to :attendee` foreign key: `attendee_id` (ref users)
 
 ---
-`taggings`
+`categorizations`
 ---
 | Column name | Data type | Details |
 |-------------|:---------:|--------:|
