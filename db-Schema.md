@@ -79,17 +79,3 @@ associations:
 * `belongs_to :category` foreign key: `category_id` 
 
 ---
-`locations`
----
-| Column name | Data type | Details |
-|-------------|:---------:|--------:|
-`id`|integer|not null, indexed, unique to event_id
-`name`|string|not null
-`lat`|float|
-`lng`|float
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
----
-
-associations:
-* `has_one :event`
