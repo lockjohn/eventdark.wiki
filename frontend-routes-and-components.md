@@ -26,28 +26,25 @@ The following routes, defined in App, will render as main components:
 * `/organizer/signup`
   * `CreateEventForm`
 
-* `/u/:userId`
+* `/events/tickets`
   * `UserShowPage`
-  * `BookmarksIndex`
-    * `BookmarksIndexItem`
   * `RegistrationsIndex`
     * `RegistrationsIndexItem`
-  * `FollowingIndex`
-    * `FollowingIndexItem`
 
-* `/u/:userId/myprofile`
-  * `OrganizerProfileForm`
-* `/u/:userId/myevents`
-  * `OrganizerManageEvents`
-
-* `/location/events`
-  * `LocationEvents`
-  * `CategoryIconIndex`
-
-* `/location/events/:eventId`
+* `/events/:eventId`
   * `EventShowPage`
-  * `OrganizerDescription`
-  * `EventCategoryLocationSimilarIndex`
-    * `EventCategoryLocationSimilarIndexItem`
-  * `EventTagsIndex`
+  * `RegisterModal`
+  * `EventCategoriesIndex`
     * `EventTagsIndexItem`
+
+* `/events/new`
+  * `CreateEventForm`
+
+* `/events/:eventId/edit`
+  * `EventEditPage`
+
+* `/e/:category`
+  * `CategoryIndexPage`
+
+* `/search/:search-params`
+  * `SearchShowPage`
