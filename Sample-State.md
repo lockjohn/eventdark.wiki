@@ -27,7 +27,7 @@
         available: false,
       },
     },
-    Registrations: {
+    Tickets: {
       1: {
         id: 1,
         event_id: 2,
@@ -43,31 +43,6 @@
         event_id: 1,
         attendee_id: 275
       }
-    },
-    Categories:{
-      1: {
-        id: 1,
-        category: "Family Fun"
-      }
-      2: {
-        id: 2,
-        category: "Things to do in Diablo, CA"
-      }
-    },
-    Taggings:{
-      1: {
-        id: 1,
-        category_id: 2,
-        event_id: 1,
-      },
-    },
-    Locations:{
-      1:{
-        id: 1,
-        name: Oakland, Ca
-        lat: 
-        lng:
-       },
     },
     Users: {
       111: {
