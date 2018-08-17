@@ -13,9 +13,6 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### `search`
-* `GET /api/search/?k=v` - index of search results
-
 ### `events`
 * `GET /api/events` - returns relevant events (filtered by data/params)
 * `GET /api/events/:id` - returns event
@@ -29,16 +26,3 @@
 
 -Note: registrations does not include a GET route, will render with the api/users/show.json.jbuilder view.
 
-### `bookmarks`
-* `POST /api/users/:user_id/bookmarks` - bookmark an event
-* `DELETE /api/users/:user_id/bookmarks` - bookmark an event
-
--Note: bookmarks does not include a GET route, will render the api/users/show.json.jbuilder view.
-
-bonus:
-
-### `followings`
-* `POST /api/users/:user_id/followings` - follow an organizer
-* `DELETE /api/users/:user_id/followings` - unfollow an organizer
-
--Note: follows does not include a GET route because we will have these routes render the api/users/show.json.jbuilder view.
